@@ -1,6 +1,6 @@
 services:
   database:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     ports:
       # Ans Loopback gebunden: Docker haengt seine Regeln vor die von ufw, ein
       # offener Port waere also in jedem Netz erreichbar, in dem der Rechner haengt.
